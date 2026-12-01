@@ -53,6 +53,9 @@ section+section{border-top:1px solid var(--filet)}
 .btn.contour{border:1px solid var(--bleu-nuit);color:var(--bleu-nuit)}
 .btn.contour:hover{background:var(--bleu-nuit);color:var(--fond)}
 .actions-btn{display:flex;flex-wrap:wrap;gap:12px;margin-top:var(--espace-3)}
+.btn-icone{display:inline-flex;width:48px;height:48px;align-items:center;justify-content:center;background:var(--jaune-or);border-radius:var(--angle-1);transition:box-shadow .2s}
+.btn-icone:hover{box-shadow:var(--ombre-1)}
+.btn-icone svg{width:20px;height:20px;fill:var(--encre)}
 
 /* Photo + légende */
 .photo{position:relative;overflow:hidden;background:var(--filet)}
@@ -174,9 +177,9 @@ footer{border-top:1px solid var(--filet);padding:var(--espace-4) 0 var(--espace-
  <h2>Nos actions</h2>
  <p class="chapeau">Un suivi régulier, des temps forts autour de l'orientation et une ouverture culturelle, tout au long de l'année.</p>
  <div class="grille3">
-  <article class="encadre"><div class="photo"><img src="img/tutorat.jpg" alt="Un tuteur et un élève au tableau pendant une séance" loading="lazy"></div><div class="texte"><h3>Tutorat hebdomadaire</h3><p>Chaque semaine, en binôme ou en petit groupe : méthodologie, aide aux devoirs, remise à niveau et prise de parole.</p></div></article>
+  <article class="encadre"><div class="photo"><img src="img/tutorat.jpg" alt="Des collégiens et un tuteur devant la cathédrale Saint-Guy à Prague" loading="lazy"></div><div class="texte"><h3>Tutorat hebdomadaire</h3><p>Chaque semaine, en binôme ou en petit groupe : méthodologie, aide aux devoirs, remise à niveau et prise de parole.</p></div></article>
   <article class="encadre"><div class="photo"><img src="img/orientation.jpg" alt="Sweat Objectif Réussite pendant une séance" loading="lazy"></div><div class="texte"><h3>Orientation</h3><p>Le forum Objectif Orientation, des ateliers et des rencontres pour découvrir les filières et les métiers, pour aider chacun à construire son projet.</p></div></article>
-  <article class="encadre"><div class="photo"><img src="img/sorties.jpg" alt="Des collégiens et un tuteur devant la cathédrale Saint-Guy à Prague" loading="lazy"></div><div class="texte"><h3>Ouverture culturelle</h3><p>Une à deux sorties par mois (musées, théâtre, concerts) et, au printemps, un voyage culturel dans une grande ville européenne.</p></div></article>
+  <article class="encadre"><div class="photo"><img src="img/sorties.jpg" alt="Un tuteur et un élève au tableau pendant une séance" loading="lazy"></div><div class="texte"><h3>Ouverture culturelle</h3><p>Une à deux sorties par mois (musées, théâtre, concerts) et, au printemps, un voyage culturel dans une grande ville européenne.</p></div></article>
  </div>
 </div></section>
 
@@ -236,7 +239,7 @@ footer{border-top:1px solid var(--filet);padding:var(--espace-4) 0 var(--espace-
   <div>
    <p class="chapeau">Sorties, matériel, voyage : tout est financé par l'association. Un don, un partenariat ou un peu de votre temps permet d'en faire davantage pour les élèves.</p>
    <p class="secondaire" style="margin-top:var(--espace-2)">Objectif Réussite est reconnue d'intérêt général : vos dons ouvrent droit à une réduction d'impôt, et un reçu fiscal vous est délivré.</p>
-   <div class="actions-btn"><a class="btn plein" href="mailto:contact@or-edhec.com?subject=Soutenir%20Objectif%20R%C3%A9ussite">Nous écrire</a></div>
+   <div class="actions-btn"><a class="btn plein" href="mailto:contact@or-edhec.com?subject=Soutenir%20Objectif%20R%C3%A9ussite">Nous écrire</a><a class="btn-icone" href="https://www.instagram.com/objectif.reussite.edhec/" aria-label="Suivre Objectif Réussite sur Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg></a><a class="btn-icone" href="https://www.linkedin.com/company/objectif-r-ussite/" aria-label="Suivre Objectif Réussite sur LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.6V9h3.5v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg></a></div>
   </div>
   <ul>
    <li><strong>Faire un don</strong><br><span class="secondaire">Particuliers et entreprises.</span></li>
@@ -261,6 +264,7 @@ footer{border-top:1px solid var(--filet);padding:var(--espace-4) 0 var(--espace-
    <h3>Nous suivre</h3>
    <div class="reseaux">
     <a href="https://www.instagram.com/objectif.reussite.edhec/" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg></a>
+    <a href="https://www.linkedin.com/company/objectif-r-ussite/" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.6V9h3.5v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg></a>
     <a href="https://www.facebook.com/objectif.reussite.edhec/" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v2.9h-1.5c-1.5 0-2 .9-2 1.9V12h3.3l-.5 3.5h-2.8v8.4A12 12 0 0 0 24 12z"/></svg></a>
    </div>
   </div>
