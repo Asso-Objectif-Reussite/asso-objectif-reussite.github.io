@@ -20,6 +20,7 @@
     if (PROJET && segs[0] && segs[0].toLowerCase() === PROJET.toLowerCase()) segs = segs.slice(1);
     window.BASE = PROJET ? '/' + PROJET + '/' : '/';
     window.CLE = segs.join('/').replace(/(^|\/)index\.html$/i, '').toLowerCase();
+    if (window.CLE === 'outils') window.CLE = '';
     document.write('<base href="' + window.BASE + '">');
   })();
 </script>
