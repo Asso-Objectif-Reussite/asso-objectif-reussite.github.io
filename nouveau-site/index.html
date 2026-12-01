@@ -89,6 +89,9 @@ section+section{border-top:1px solid var(--filet)}
 .liste{list-style:none}
 .liste li{padding:var(--espace-2) 0;border-top:1px solid var(--filet)}
 .liste li:last-child{border-bottom:1px solid var(--filet)}
+.etab{display:grid;grid-template-columns:1fr 1fr;column-gap:var(--espace-4);margin-top:var(--espace-3)}
+.etab li:nth-last-child(2){border-bottom:1px solid var(--filet)}
+@media(max-width:860px){.etab{grid-template-columns:1fr}.etab li:nth-last-child(2){border-bottom:0}}
 .liste strong{display:block}
 .liste span{color:var(--encre-secondaire);font-size:15px}
 
@@ -156,7 +159,7 @@ footer{border-top:1px solid var(--filet);padding:var(--espace-4) 0 var(--espace-
 <section class="chiffres" aria-label="Objectif Réussite en chiffres"><div class="wrap">
  <div><b>2006</b><span>année de création</span></div>
  <div><b>70+</b><span>jeunes accompagnés chaque année</span></div>
- <div><b>5</b><span>lieux de tutorat chaque semaine</span></div>
+ <div><b>6</b><span>établissements partenaires</span></div>
  <div><b>14</b><span>voyages culturels en Europe</span></div>
 </div></section>
 
@@ -171,34 +174,23 @@ footer{border-top:1px solid var(--filet);padding:var(--espace-4) 0 var(--espace-
  <h2>Nos actions</h2>
  <p class="chapeau">Un suivi régulier, des temps forts autour de l'orientation et une ouverture culturelle, tout au long de l'année.</p>
  <div class="grille3">
-  <article class="encadre"><div class="photo"><img src="img/tutorat.jpg" alt="" loading="lazy"></div><div class="texte"><h3>Tutorat hebdomadaire</h3><p>Chaque semaine, en binôme ou en petit groupe : méthodologie, aide aux devoirs, remise à niveau et prise de parole.</p></div></article>
-  <article class="encadre"><div class="photo"><img src="img/orientation.jpg" alt="" loading="lazy"></div><div class="texte"><h3>Orientation</h3><p>Le forum Objectif Orientation, des ateliers et des rencontres pour découvrir les filières et les métiers, en partenariat avec Révélation Entreprendre.</p></div></article>
-  <article class="encadre"><div class="photo"><img src="img/sorties.jpg" alt="" loading="lazy"></div><div class="texte"><h3>Ouverture culturelle</h3><p>Une à deux sorties par mois (musées, théâtre, concerts) et, au printemps, un voyage culturel dans une grande ville européenne.</p></div></article>
+  <article class="encadre"><div class="photo"><img src="img/tutorat.jpg" alt="Un tuteur et un élève au tableau pendant une séance" loading="lazy"></div><div class="texte"><h3>Tutorat hebdomadaire</h3><p>Chaque semaine, en binôme ou en petit groupe : méthodologie, aide aux devoirs, remise à niveau et prise de parole.</p></div></article>
+  <article class="encadre"><div class="photo"><img src="img/orientation.jpg" alt="Sweat Objectif Réussite pendant une séance" loading="lazy"></div><div class="texte"><h3>Orientation</h3><p>Le forum Objectif Orientation, des ateliers et des rencontres pour découvrir les filières et les métiers, pour aider chacun à construire son projet.</p></div></article>
+  <article class="encadre"><div class="photo"><img src="img/sorties.jpg" alt="Des collégiens et un tuteur devant la cathédrale Saint-Guy à Prague" loading="lazy"></div><div class="texte"><h3>Ouverture culturelle</h3><p>Une à deux sorties par mois (musées, théâtre, concerts) et, au printemps, un voyage culturel dans une grande ville européenne.</p></div></article>
  </div>
 </div></section>
 
 <section id="lieux"><div class="wrap">
  <h2>Où nous intervenons</h2>
  <p class="chapeau">Nous adaptons notre action aux besoins de chaque établissement partenaire.</p>
- <div class="deux-col">
-  <div>
-   <h3>Établissements et structures</h3>
-   <ul class="liste">
-    <li><strong>Collège Lucie Aubrac, Tourcoing</strong><span>Notre partenariat historique, depuis 2006 : tutorat individuel des 4e et 3e chaque jeudi, sorties et voyage culturel.</span></li>
-    <li><strong>Foyer Henri Pestalozzi, Lille</strong><span>Aide aux devoirs, ateliers de lecture et sorties pour des enfants de 5 à 12 ans.</span></li>
-    <li><strong>Foyer Denis Cordonnier, Lille</strong><span>Aide aux devoirs et remise à niveau pour des jeunes de niveau collège.</span></li>
-    <li><strong>Et d'autres structures de la métropole lilloise</strong><span>Tutorat de collégiens et lycéens, chaque semaine hors vacances scolaires.</span></li>
-   </ul>
-  </div>
-  <div>
-   <h3>Associations partenaires</h3>
-   <ul class="liste">
-    <li><strong>Révélation Entreprendre</strong><span>Ateliers d'orientation.</span></li>
-    <li><strong>Rencontres Musicales</strong><span>Concerts et découverte de la musique.</span></li>
-    <li><strong>La Clef des planches</strong><span>Ateliers de théâtre.</span></li>
-   </ul>
-  </div>
- </div>
+ <ul class="liste etab">
+  <li><strong>Collège Lucie Aubrac, Tourcoing</strong><span>Notre partenariat historique, depuis 2006 : tutorat individuel des 4e et 3e chaque jeudi, sorties et voyage culturel.</span></li>
+  <li><strong>Lycée Van der Meersch, Roubaix</strong><span>Aide aux devoirs, préparation du bac, sorties et journée Objectif Orientation.</span></li>
+  <li><strong>Lycée Jean Moulin, Roubaix</strong><span>Dans le cadre des Cordées de la réussite : préparation des lycéens aux oraux du programme EDHEC International BBA.</span></li>
+  <li><strong>Lycée Montebello, Lille</strong><span>Tutorat, conférences d'orientation et ateliers de lettres de motivation pour les terminales.</span></li>
+  <li><strong>Foyer Henri Pestalozzi, Lille</strong><span>Aide aux devoirs, ateliers de lecture et sorties pour des enfants de 5 à 12 ans, depuis 2008.</span></li>
+  <li><strong>Foyer Denis Cordonnier, Lille</strong><span>Aide aux devoirs et remise à niveau pour des jeunes de niveau collège.</span></li>
+ </ul>
 </div></section>
 
 <section id="voyages"><div class="wrap">
