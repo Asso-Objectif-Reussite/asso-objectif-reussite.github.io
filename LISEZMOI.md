@@ -1,3 +1,11 @@
+# Site d'Objectif Réussite
+
+- `index.html`, `fonts/`, `img/` : le site vitrine de l'association, servi à la racine.
+- `outils/` : la page qui liste les outils internes (anciennement à la racine).
+- `404.html` + `liens.js` : les liens courts (`/ndf`, `/rf`…) fonctionnent toujours, via la page 404.
+
+---
+
 # Liens courts de l'association
 
 Une seule adresse pour tous les outils de l'association :
