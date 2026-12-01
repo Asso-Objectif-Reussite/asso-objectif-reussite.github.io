@@ -35,7 +35,20 @@ nav{display:flex;align-items:center;justify-content:space-between;height:64px;ga
 nav ul{display:flex;gap:28px;list-style:none;font-size:15px}
 nav ul a{text-decoration:none;color:var(--encre-secondaire)}
 nav ul a:hover{color:var(--encre)}
-@media(max-width:860px){nav ul{display:none}}
+.menu-btn{display:none}
+@media(max-width:860px){
+ nav{position:relative}
+ .menu-btn{display:inline-flex;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;padding:10px;background:none;border:1px solid var(--filet);border-radius:var(--angle-1);cursor:pointer}
+ .menu-btn span{display:block;height:2px;background:var(--encre);transition:transform .2s,opacity .2s}
+ .menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+ .menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0}
+ .menu-btn[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+ nav ul{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:var(--fond);border-bottom:1px solid var(--filet);box-shadow:var(--ombre-2);padding:var(--espace-1) 0}
+ nav ul.ouvert{display:flex}
+ nav ul a{display:block;padding:14px var(--espace-2);font-size:17px;color:var(--encre)}
+ .marque img{height:32px}
+ .marque{font-size:17px}
+}
 
 /* Titres */
 h1{font-size:clamp(36px,5.2vw,56px);line-height:1.08;letter-spacing:-.01em;font-weight:700;color:var(--jaune-or)}
@@ -115,6 +128,22 @@ section+section{border-top:1px solid var(--filet)}
 .soutien ul{list-style:none}
 .soutien li{padding:10px 0;border-top:1px solid var(--filet)}
 
+/* Ajustements mobile */
+@media(max-width:600px){
+ section{padding:48px 0}
+ h2{font-size:28px;line-height:34px}
+ .chapeau{font-size:17px;line-height:26px}
+ .actions-btn .btn{flex:1 1 auto;text-align:center}
+ .duo{grid-template-rows:120px auto}
+ .chiffres b{font-size:36px;line-height:40px}
+ .voyages{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+ .voyages li{min-width:0;padding:8px 10px}
+ .voyages b{font-size:16px;line-height:20px}
+ .encadre[style]{padding:var(--espace-2)!important}
+ .galerie{grid-auto-rows:140px;gap:8px}
+ .soutien .actions-btn .btn{flex:1 1 100%}
+}
+
 /* Pied de page */
 footer{border-top:1px solid var(--filet);padding:var(--espace-4) 0 var(--espace-3)}
 .pied{display:grid;grid-template-columns:2fr 1fr 1fr;gap:var(--espace-3);font-size:15px}
@@ -134,7 +163,8 @@ footer{border-top:1px solid var(--filet);padding:var(--espace-4) 0 var(--espace-
 
 <header id="haut"><nav class="wrap" aria-label="Navigation principale">
  <a class="marque" href="#haut"><img src="logo.png" alt="">Objectif Réussite</a>
- <ul>
+ <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+ <ul id="menu">
   <li><a href="#association">L'association</a></li>
   <li><a href="#actions">Nos actions</a></li>
   <li><a href="#lieux">Où nous intervenons</a></li>
@@ -277,6 +307,11 @@ footer{border-top:1px solid var(--filet);padding:var(--espace-4) 0 var(--espace-
 <script>
 const h=document.querySelector('header');
 addEventListener('scroll',()=>h.classList.toggle('scrolled',scrollY>8),{passive:true});
+const mb=document.querySelector('.menu-btn'),menu=document.getElementById('menu');
+const fermer=()=>{menu.classList.remove('ouvert');mb.setAttribute('aria-expanded','false');mb.setAttribute('aria-label','Ouvrir le menu')};
+mb.addEventListener('click',()=>{const o=menu.classList.toggle('ouvert');mb.setAttribute('aria-expanded',o);mb.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu')});
+menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',fermer));
+addEventListener('keydown',e=>{if(e.key==='Escape')fermer()});
 </script>
 </body>
 </html>
