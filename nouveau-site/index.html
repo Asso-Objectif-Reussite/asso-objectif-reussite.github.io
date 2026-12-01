@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Objectif Réussite – Égalité des chances, EDHEC Lille</title>
+<meta name="description" content="Objectif Réussite, association étudiante de l'EDHEC reconnue d'intérêt général, accompagne depuis 2006 des collégiens et lycéens de la métropole lilloise : tutorat, orientation, ouverture culturelle.">
+<link rel="icon" href="../icone-512.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<style>
+@font-face{font-family:"Brown Std";src:url(fonts/BrownStd-Regular.otf) format("opentype");font-weight:400;font-display:swap}
+@font-face{font-family:"Brown Std";src:url(fonts/BrownStd-Bold.otf) format("opentype");font-weight:700;font-display:swap}
+:root{
+ --jaune-or:#F6CD5B;--bleu-nuit:#1F3A5F;--fond:#FFFFFF;--encre:#000000;--encre-secondaire:#5C5C5C;--filet:#E4E4E4;
+ --espace-1:8px;--espace-2:16px;--espace-3:32px;--espace-4:64px;
+ --angle-1:4px;
+ --ombre-1:0 1px 2px rgba(0,0,0,.06),0 4px 12px rgba(0,0,0,.06);
+ --ombre-2:0 4px 8px rgba(0,0,0,.06),0 12px 32px rgba(0,0,0,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font-family:"Brown Std","Helvetica Neue",Arial,sans-serif;font-size:16px;line-height:24px;color:var(--encre);background:var(--fond)}
+img{display:block;max-width:100%}
+a{color:inherit}
+a:focus-visible,.btn:focus-visible{outline:2px solid var(--bleu-nuit);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 var(--espace-2)}
+@media(min-width:720px){.wrap{padding:0 var(--espace-3)}}
+
+/* En-tête */
+header{position:sticky;top:0;z-index:10;background:var(--fond);border-bottom:1px solid var(--filet);transition:box-shadow .2s}
+header.scrolled{box-shadow:var(--ombre-1)}
+nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:var(--espace-2)}
+.marque{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:700;font-size:18px}
+.marque img{height:40px;width:auto}
+nav ul{display:flex;gap:28px;list-style:none;font-size:15px}
+nav ul a{text-decoration:none;color:var(--encre-secondaire)}
+nav ul a:hover{color:var(--encre)}
+@media(max-width:860px){nav ul{display:none}}
+
+/* Titres */
+h1{font-size:clamp(36px,5.2vw,56px);line-height:1.08;letter-spacing:-.01em;font-weight:700;color:var(--jaune-or)}
+h2{font-size:32px;line-height:38px;font-weight:700;color:var(--jaune-or);margin-bottom:var(--espace-2)}
+h3{font-size:18px;line-height:24px;font-weight:700;color:var(--encre);margin-bottom:var(--espace-1)}
+.chapeau{font-size:18px;line-height:28px;max-width:680px}
+.secondaire{color:var(--encre-secondaire)}
+section{padding:var(--espace-4) 0}
+section+section{border-top:1px solid var(--filet)}
+
+/* Boutons */
+.btn{display:inline-block;padding:12px 22px;border-radius:var(--angle-1);font-weight:700;text-decoration:none;font-size:16px;transition:box-shadow .2s}
+.btn.plein{background:var(--jaune-or);color:var(--encre)}
+.btn.plein:hover{box-shadow:var(--ombre-1)}
+.btn.contour{border:1px solid var(--bleu-nuit);color:var(--bleu-nuit)}
+.btn.contour:hover{background:var(--bleu-nuit);color:var(--fond)}
+.actions-btn{display:flex;flex-wrap:wrap;gap:12px;margin-top:var(--espace-3)}
+
+/* Photo + légende */
+.photo{position:relative;overflow:hidden;background:var(--filet)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.legende-photo{position:absolute;left:16px;bottom:16px;background:var(--jaune-or);color:var(--encre);font-size:13px;line-height:18px;font-weight:700;padding:6px 12px}
+
+/* Accueil */
+.accueil{display:grid;grid-template-columns:1fr 1fr;gap:var(--espace-4);align-items:center;padding:var(--espace-4) 0}
+.accueil .photo{aspect-ratio:4/3}
+.accueil p.chapeau{margin-top:var(--espace-2)}
+@media(max-width:860px){.accueil{grid-template-columns:1fr;gap:var(--espace-3);padding:var(--espace-3) 0 var(--espace-4)}}
+
+/* Chiffres (seul aplat bleu nuit de la page) */
+.chiffres{background:var(--bleu-nuit);color:var(--fond);padding:var(--espace-3) 0;border:0}
+.chiffres .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--espace-3)}
+.chiffres b{display:block;font-size:44px;line-height:48px;color:var(--jaune-or)}
+.chiffres span{display:block;margin-top:4px;font-size:15px;line-height:20px}
+@media(max-width:720px){.chiffres .wrap{grid-template-columns:repeat(2,1fr)}}
+.chiffres+section{border-top:0}
+
+/* Grilles d'encadrés */
+.grille3{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--espace-3);margin-top:var(--espace-3)}
+@media(max-width:860px){.grille3{grid-template-columns:1fr}}
+.encadre{border:1px solid var(--bleu-nuit);background:var(--fond)}
+.encadre .photo{aspect-ratio:3/2}
+.encadre .texte{padding:var(--espace-2)}
+.encadre p{color:var(--encre-secondaire)}
+
+/* Lieux et partenaires */
+.deux-col{display:grid;grid-template-columns:1fr 1fr;gap:var(--espace-4);margin-top:var(--espace-3)}
+@media(max-width:860px){.deux-col{grid-template-columns:1fr;gap:var(--espace-3)}}
+.liste{list-style:none}
+.liste li{padding:var(--espace-2) 0;border-top:1px solid var(--filet)}
+.liste li:last-child{border-bottom:1px solid var(--filet)}
+.liste strong{display:block}
+.liste span{color:var(--encre-secondaire);font-size:15px}
+
+/* Voyages */
+.voyages{display:flex;flex-wrap:wrap;gap:12px;margin-top:var(--espace-3);list-style:none}
+.voyages li{border:1px solid var(--bleu-nuit);padding:10px 16px;min-width:120px}
+.voyages b{display:block;color:var(--bleu-nuit);font-size:20px;line-height:24px}
+.voyages span{font-size:13px;color:var(--encre-secondaire)}
+
+/* Galerie */
+.galerie{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:var(--espace-2);margin-top:var(--espace-3)}
+.galerie .photo:first-child{grid-column:span 2;grid-row:span 2}
+@media(max-width:720px){.galerie{grid-template-columns:repeat(2,1fr);grid-auto-rows:160px}}
+
+/* Soutenir */
+.soutien{border:1px solid var(--bleu-nuit);padding:var(--espace-3);display:grid;grid-template-columns:1.4fr 1fr;gap:var(--espace-3);align-items:start}
+@media(max-width:860px){.soutien{grid-template-columns:1fr;padding:var(--espace-2)}}
+.soutien ul{list-style:none}
+.soutien li{padding:10px 0;border-top:1px solid var(--filet)}
+
+/* Pied de page */
+footer{border-top:1px solid var(--filet);padding:var(--espace-4) 0 var(--espace-3)}
+.pied{display:grid;grid-template-columns:2fr 1fr 1fr;gap:var(--espace-3);font-size:15px}
+@media(max-width:720px){.pied{grid-template-columns:1fr}}
+.pied h3{margin-bottom:var(--espace-1)}
+.pied p,.pied li{color:var(--encre-secondaire)}
+.pied ul{list-style:none}
+.pied a{text-decoration:none}.pied a:hover{text-decoration:underline}
+.reseaux{display:flex;gap:12px;margin-top:var(--espace-1)}
+.reseaux a{display:inline-flex;width:36px;height:36px;align-items:center;justify-content:center;border:1px solid var(--filet);border-radius:var(--angle-1)}
+.reseaux a:hover{border-color:var(--encre)}
+.reseaux svg{width:18px;height:18px;fill:var(--encre)}
+.mentions{margin-top:var(--espace-3);font-size:13px;color:var(--encre-secondaire)}
+</style>
+</head>
+<body>
+
+<header id="haut"><nav class="wrap" aria-label="Navigation principale">
+ <a class="marque" href="#haut"><img src="../logo.png" alt="">Objectif Réussite</a>
+ <ul>
+  <li><a href="#association">L'association</a></li>
+  <li><a href="#actions">Nos actions</a></li>
+  <li><a href="#lieux">Où nous intervenons</a></li>
+  <li><a href="#soutenir">Nous soutenir</a></li>
+  <li><a href="#contact">Contact</a></li>
+ </ul>
+</nav></header>
+
+<main>
+<div class="wrap accueil">
+ <div>
+  <h1>L'égalité des chances, une rencontre à la fois.</h1>
+  <p class="chapeau">Objectif Réussite est une association étudiante de l'EDHEC, reconnue d'intérêt général. Depuis 2006, ses bénévoles accompagnent chaque semaine des collégiens et lycéens de la métropole lilloise vers la réussite scolaire et l'orientation de leur choix.</p>
+  <div class="actions-btn">
+   <a class="btn plein" href="#soutenir">Nous soutenir</a>
+   <a class="btn contour" href="#actions">Découvrir nos actions</a>
+  </div>
+ </div>
+ <div class="photo"><img src="img/hero.jpg" alt="Vue de Prague, le château et la Vltava"><span class="legende-photo">Prague, voyage culturel 2026</span></div>
+</div>
+
+<section class="chiffres" aria-label="Objectif Réussite en chiffres"><div class="wrap">
+ <div><b>2006</b><span>année de création</span></div>
+ <div><b>70+</b><span>jeunes accompagnés chaque année</span></div>
+ <div><b>5</b><span>lieux de tutorat chaque semaine</span></div>
+ <div><b>14</b><span>voyages culturels en Europe</span></div>
+</div></section>
+
+<section id="association"><div class="wrap">
+ <h2>Qui sommes-nous</h2>
+ <p class="chapeau">À talent égal, l'origine sociale pèse encore lourd sur les parcours scolaires. Nos bénévoles, étudiants de l'EDHEC, transmettent méthodes, confiance et codes, pour que chaque élève puisse viser haut.</p>
+ <p class="chapeau secondaire" style="margin-top:var(--espace-2)">Chaque tuteur suit les mêmes élèves tout au long de l'année : le suivi est individualisé et le lien se construit au fil des séances et des sorties. Toutes nos actions sont entièrement prises en charge par l'association, sans frais pour les familles.</p>
+</div></section>
+
+<section id="actions"><div class="wrap">
+ <h2>Nos actions</h2>
+ <p class="chapeau">Un suivi régulier, des temps forts autour de l'orientation et une ouverture culturelle, tout au long de l'année.</p>
+ <div class="grille3">
+  <article class="encadre"><div class="photo"><img src="img/tutorat.jpg" alt="" loading="lazy"></div><div class="texte"><h3>Tutorat hebdomadaire</h3><p>Chaque semaine, en binôme ou en petit groupe : méthodologie, aide aux devoirs, remise à niveau et prise de parole.</p></div></article>
+  <article class="encadre"><div class="photo"><img src="img/orientation.jpg" alt="" loading="lazy"></div><div class="texte"><h3>Orientation</h3><p>Le forum Objectif Orientation, des ateliers et des rencontres pour découvrir les filières et les métiers, en partenariat avec Révélation Entreprendre.</p></div></article>
+  <article class="encadre"><div class="photo"><img src="img/sorties.jpg" alt="" loading="lazy"></div><div class="texte"><h3>Ouverture culturelle</h3><p>Une à deux sorties par mois (musées, théâtre, concerts) et, au printemps, un voyage culturel dans une grande ville européenne.</p></div></article>
+ </div>
+</div></section>
+
+<section id="lieux"><div class="wrap">
+ <h2>Où nous intervenons</h2>
+ <p class="chapeau">Nous adaptons notre action aux besoins de chaque établissement partenaire.</p>
+ <div class="deux-col">
+  <div>
+   <h3>Établissements et structures</h3>
+   <ul class="liste">
+    <li><strong>Collège Lucie Aubrac, Tourcoing</strong><span>Notre partenariat historique, depuis 2006 : tutorat individuel des 4e et 3e chaque jeudi, sorties et voyage culturel.</span></li>
+    <li><strong>Foyer Henri Pestalozzi, Lille</strong><span>Aide aux devoirs, ateliers de lecture et sorties pour des enfants de 5 à 12 ans.</span></li>
+    <li><strong>Foyer Denis Cordonnier, Lille</strong><span>Aide aux devoirs et remise à niveau pour des jeunes de niveau collège.</span></li>
+    <li><strong>Et d'autres structures de la métropole lilloise</strong><span>Tutorat de collégiens et lycéens, chaque semaine hors vacances scolaires.</span></li>
+   </ul>
+  </div>
+  <div>
+   <h3>Associations partenaires</h3>
+   <ul class="liste">
+    <li><strong>Révélation Entreprendre</strong><span>Ateliers d'orientation.</span></li>
+    <li><strong>Rencontres Musicales</strong><span>Concerts et découverte de la musique.</span></li>
+    <li><strong>La Clef des planches</strong><span>Ateliers de théâtre.</span></li>
+   </ul>
+  </div>
+ </div>
+</div></section>
+
+<section id="voyages"><div class="wrap">
+ <h2>Nos voyages culturels</h2>
+ <p class="chapeau">Chaque printemps, l'association emmène les collégiens de Lucie Aubrac découvrir une grande ville européenne, entièrement à ses frais.</p>
+ <ul class="voyages">
+  <li><b>Prague</b><span>2026</span></li>
+  <li><b>Athènes</b><span>2025</span></li>
+  <li><b>Lisbonne</b><span>2024</span></li>
+  <li><b>Athènes</b><span>2023</span></li>
+  <li><b>Rome</b><span>2022</span></li>
+  <li><b>Paris</b><span>2021</span></li>
+  <li><b>Prague</b><span>2019</span></li>
+  <li><b>Milan</b><span>2018</span></li>
+  <li><b>Édimbourg</b><span>2017</span></li>
+  <li><b>Séville</b><span>2016</span></li>
+  <li><b>Naples</b><span>2015</span></li>
+  <li><b>Prague</b><span>2014</span></li>
+  <li><b>Lisbonne</b><span>2013</span></li>
+  <li><b>Rome</b><span>2012</span></li>
+ </ul>
+</div></section>
+
+<section id="galerie"><div class="wrap">
+ <h2>En images</h2>
+ <div class="galerie">
+  <div class="photo"><img src="img/g2.jpg" alt="Façade de la vieille ville de Prague" loading="lazy"><span class="legende-photo">Prague, avril 2026</span></div>
+  <div class="photo"><img src="img/g1.jpg" alt="La tour de Petřín" loading="lazy"></div>
+  <div class="photo"><img src="img/g3.jpg" alt="Façades colorées à Prague" loading="lazy"></div>
+  <div class="photo"><img src="img/g4.jpg" alt="Immeuble ancien du centre de Prague" loading="lazy"></div>
+  <div class="photo"><img src="img/asso.jpg" alt="Façade d'un bâtiment officiel à Prague" loading="lazy"></div>
+ </div>
+</div></section>
+
+<section id="soutenir"><div class="wrap">
+ <h2>Nous soutenir</h2>
+ <div class="soutien">
+  <div>
+   <p class="chapeau">Sorties, matériel, voyage : tout est financé par l'association. Un don, un partenariat ou un peu de votre temps permet d'en faire davantage pour les élèves.</p>
+   <p class="secondaire" style="margin-top:var(--espace-2)">Objectif Réussite est reconnue d'intérêt général : vos dons ouvrent droit à une réduction d'impôt, et un reçu fiscal vous est délivré.</p>
+   <div class="actions-btn"><a class="btn plein" href="mailto:contact@or-edhec.com?subject=Soutenir%20Objectif%20R%C3%A9ussite">Nous écrire</a></div>
+  </div>
+  <ul>
+   <li><strong>Faire un don</strong><br><span class="secondaire">Particuliers et entreprises.</span></li>
+   <li><strong>Devenir partenaire</strong><br><span class="secondaire">Mécénat, sorties, voyage culturel.</span></li>
+   <li><strong>Accueillir une sortie</strong><br><span class="secondaire">Musées, théâtres, entreprises.</span></li>
+  </ul>
+ </div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+ <div class="pied">
+  <div>
+   <h3>Objectif Réussite</h3>
+   <p>Association étudiante de l'EDHEC, reconnue d'intérêt général<br>24 avenue Gustave Delory, 59100 Roubaix</p>
+  </div>
+  <div>
+   <h3>Contact</h3>
+   <ul><li><a href="mailto:contact@or-edhec.com">contact@or-edhec.com</a></li></ul>
+  </div>
+  <div>
+   <h3>Nous suivre</h3>
+   <div class="reseaux">
+    <a href="https://www.instagram.com/objectif.reussite.edhec/" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg></a>
+    <a href="https://www.facebook.com/objectif.reussite.edhec/" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v2.9h-1.5c-1.5 0-2 .9-2 1.9V12h3.3l-.5 3.5h-2.8v8.4A12 12 0 0 0 24 12z"/></svg></a>
+   </div>
+  </div>
+ </div>
+ <p class="mentions">© 2026 Objectif Réussite. Photos : membres de l'association.</p>
+</div></footer>
+
+<script>
+const h=document.querySelector('header');
+addEventListener('scroll',()=>h.classList.toggle('scrolled',scrollY>8),{passive:true});
+</script>
+</body>
+</html>
